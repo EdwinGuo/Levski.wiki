@@ -1,3 +1,5 @@
+link: http://www.javamadesoeasy.com/2015/02/hashmap-custom-implementation.html
+
 1) Custom HashMap in java >
 2) Entry<K,V>
 3) Putting 5 key-value pairs in custom/own HashMap  (step-by-step) in java>
