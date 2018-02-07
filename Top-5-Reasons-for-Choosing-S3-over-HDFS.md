@@ -1,4 +1,7 @@
-Top 5 Reasons for Choosing S3 over HDFS
+https://databricks.com/blog/2017/05/31/top-5-reasons-for-choosing-s3-over-hdfs.html
+
+
+
 Cost, elasticity, availability, durability, performance, and data integrity
 May 31, 2017 by Reynold Xin, Josh Rosen and Kyle Pistor in COMPANY BLOG
 Share article on Twitter  Share article on LinkedIn  Share article on Facebook
