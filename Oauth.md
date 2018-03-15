@@ -7,3 +7,5 @@ https://www.jianshu.com/p/2b7c10291aad
 
 Cookie与Session、Django的用户认证
 https://www.jianshu.com/p/9602bc1e14a8
+
+******** Very good discussion for self sighed token https://kaleidos.net/blog/295/stateless-authentication-with-api-rest/
