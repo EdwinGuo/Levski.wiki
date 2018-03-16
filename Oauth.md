@@ -1,3 +1,5 @@
+0********* http://www.vertabelo.com/blog/technical-articles/how-to-store-authentication-data-in-a-database-part-4-implementing-the-login-with-facebook-button-in-python
+
 https://stackoverflow.com/questions/27051209/how-can-i-use-django-oauth-toolkit-with-python-social-auth
 
 https://chrisbartos.com/articles/how-to-implement-token-authentication-with-django-rest-framework/
