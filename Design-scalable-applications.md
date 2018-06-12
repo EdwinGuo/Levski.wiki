@@ -13,3 +13,6 @@ http://highscalability.com/google-architecture
 Fallacies of Distributed Computing
 Explained
 https://s3.amazonaws.com/academia.edu.documents/33921822/fallacies.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1528750127&Signature=qumx5BLnlR1yre0ImavEUATIINc%3D&response-content-disposition=inline%3B%20filename%3DFallacies.pdf
+
+GoogleTalk Architecture 
+http://highscalability.com/googletalk-architecture
