@@ -16,3 +16,6 @@ https://s3.amazonaws.com/academia.edu.documents/33921822/fallacies.pdf?AWSAccess
 
 GoogleTalk Architecture 
 http://highscalability.com/googletalk-architecture
+
+Streaming related:
+https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
