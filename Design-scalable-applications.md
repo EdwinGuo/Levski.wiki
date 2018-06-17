@@ -19,3 +19,6 @@ http://highscalability.com/googletalk-architecture
 
 Streaming related:
 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
+
+Pragmatic Programming Techniques
+http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html
