@@ -25,3 +25,5 @@ http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html
 
 
 Scalability, availablity and stability patterns: https://www.slideshare.net/jboner/scalability-availability-stability-patterns/196
+
+id generate: http://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/
