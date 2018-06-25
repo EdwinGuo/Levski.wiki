@@ -29,3 +29,6 @@ Scalability, availablity and stability patterns: https://www.slideshare.net/jbon
 id generate: http://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/
 https://mp.weixin.qq.com/s?__biz=MzIwMzg1ODcwMw==&mid=2247486409&amp;idx=1&amp;sn=364f245434b7a5acf62a37ae825fecf0&source=41#wechat_redirect
 https://soulmachine.gitbooks.io/system-design/content/cn/distributed-id-generator.html
+
+硅谷之路37 如何设计TinyURL
+https://www.bittiger.io/classpage/GdQaZh9sJqgJCZumC
