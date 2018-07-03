@@ -35,3 +35,14 @@ https://www.bittiger.io/classpage/GdQaZh9sJqgJCZumC
 
 Design ticket master:
 https://mp.weixin.qq.com/s?__biz=MzA5MzE4MjgyMw==&mid=401794176&idx=1&sn=9f7f7235be96e0d47e4ca4fe460f8456&mpshare=1&scene=1&srcid=0317mFXDqUjRejIRxeSmRcIh&key=1b9ee58ddbc59ae5dcdacdb2407359170eb5e343321bb9b82a289438dc28e52b03894bae92f99fcdb9e2b1630f9ec2dc4c79afb8a8548c1c6d0353a7f229d7e530d21b5c9c5b617ffabb7405aee88115&ascene=0&uin=MTUyMzg3NjAwMA%3D%3D&devicetype=iMac+MacBookAir7%2C1+OSX+OSX+10.12.3+build(16D32)&version=12020010&nettype=WIFI&fontScale=100&pass_ticket=0AiIToHJN8yqpuqRAsA5PaaQMJr8KtvlnZ2EqkX0zx%2BEZweRvHKyF%2ByjmycpUbVn
+
+
+Daily read for catchup:
+https://github.com/checkcheckzz/system-design-interview
+https://lethain.com/some-of-my-favorite-technical-papers/
+https://www.hiredintech.com/classrooms/system-design/lesson/73
+https://www.hiredintech.com/classrooms/system-design/lesson/69
+http://highscalability.com/blog/2011/12/19/how-twitter-stores-250-million-tweets-a-day-using-mysql.html
+https://gigaom.com/2011/12/06/facebook-shares-some-secrets-on-making-mysql-scale/
+http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html
+
