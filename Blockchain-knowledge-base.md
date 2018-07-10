@@ -8,3 +8,15 @@ but if you want a hypnotically fun version, try https://bitbonkers.com/
 
 ** Bitcoin mining the hard way: the algorithms, protocols, and bytes http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html
 ** Bitcoins the hard way: Using the raw Bitcoin protocol http://www.righto.com/2014/02/bitcoins-hard-way-using-raw-bitcoin.html
+
+What is target: https://en.bitcoin.it/wiki/Target
+
+what is difficulty: https://en.bitcoin.it/wiki/Difficulty
+
+https://bitcointalk.org/index.php?topic=323482.0
+
+What can an attacker with 51% of hash power do?: https://bitcoin.stackexchange.com/questions/658/what-can-an-attacker-with-51-of-hash-power-do
+
+https://bitcoin.stackexchange.com/questions/22925/how-to-tell-who-mined-a-bitcoin/22931#22931
+
+Block hashing algorithm: https://en.bitcoin.it/wiki/Block_hashing_algorithm
