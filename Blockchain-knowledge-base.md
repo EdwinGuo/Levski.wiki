@@ -20,3 +20,7 @@ What can an attacker with 51% of hash power do?: https://bitcoin.stackexchange.c
 https://bitcoin.stackexchange.com/questions/22925/how-to-tell-who-mined-a-bitcoin/22931#22931
 
 Block hashing algorithm: https://en.bitcoin.it/wiki/Block_hashing_algorithm
+
+How to get on Rinkeby Testnet in less than 10 minutes: https://gist.github.com/cryptogoth/10a98e8078cfd69f7ca892ddbdcf26bc
+
+
