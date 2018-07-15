@@ -27,3 +27,8 @@ Block hashing algorithm: https://en.bitcoin.it/wiki/Block_hashing_algorithm
 How to get on Rinkeby Testnet in less than 10 minutes: https://gist.github.com/cryptogoth/10a98e8078cfd69f7ca892ddbdcf26bc
 
 
+Why is the full Merkle path needed to verify a transaction? 
+https://bitcoin.stackexchange.com/questions/50674/why-is-the-full-merkle-path-needed-to-verify-a-transaction
+
+
+
