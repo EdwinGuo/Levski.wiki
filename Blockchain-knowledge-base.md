@@ -36,3 +36,5 @@ https://blockgeeks.com/guides/what-is-hashing/
 how to request ethereum tokens in faucet: http://faucet.ropsten.be:3001/
 https://faucet.metamask.io/
 
+How to interact with smart contract: https://coursetro.com/posts/code/99/Interacting-with-a-Smart-Contract-through-Web3.js-%28Tutorial%29
+
