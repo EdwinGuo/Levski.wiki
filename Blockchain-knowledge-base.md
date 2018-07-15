@@ -30,5 +30,6 @@ How to get on Rinkeby Testnet in less than 10 minutes: https://gist.github.com/c
 Why is the full Merkle path needed to verify a transaction? 
 https://bitcoin.stackexchange.com/questions/50674/why-is-the-full-merkle-path-needed-to-verify-a-transaction
 
-
+What is hashing? Under the hood of bitcoin;
+https://blockgeeks.com/guides/what-is-hashing/
 
