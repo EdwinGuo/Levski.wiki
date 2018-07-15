@@ -33,3 +33,6 @@ https://bitcoin.stackexchange.com/questions/50674/why-is-the-full-merkle-path-ne
 What is hashing? Under the hood of bitcoin;
 https://blockgeeks.com/guides/what-is-hashing/
 
+how to request ethereum tokens in faucet: http://faucet.ropsten.be:3001/
+https://faucet.metamask.io/
+
