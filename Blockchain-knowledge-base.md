@@ -44,3 +44,5 @@ How to deploy to a real testnet like ropsten:
 https://medium.com/swlh/deploy-smart-contracts-on-ropsten-testnet-through-ethereum-remix-233cd1494b4b
 https://medium.com/coinmonks/complete-walkthrough-deploy-a-smart-contract-to-development-ropsten-and-mainnet-howtobuidl-a7d1a89fa75a
 https://ethereum.stackexchange.com/questions/23279/steps-to-deploy-a-contract-using-metamask-and-truffle
+
+Let’s Build A Decentralized Game Economy Using Blockchains [Part 1]: https://medium.com/@polats/lets-build-a-decentralized-game-economy-using-blockchains-cf0a80e43da1
