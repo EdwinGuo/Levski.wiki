@@ -46,3 +46,6 @@ https://medium.com/coinmonks/complete-walkthrough-deploy-a-smart-contract-to-dev
 https://ethereum.stackexchange.com/questions/23279/steps-to-deploy-a-contract-using-metamask-and-truffle
 
 Let’s Build A Decentralized Game Economy Using Blockchains [Part 1]: https://medium.com/@polats/lets-build-a-decentralized-game-economy-using-blockchains-cf0a80e43da1
+
+51% attacks:
+https://medium.com/coinmonks/what-is-a-51-attack-or-double-spend-attack-aa108db63474
