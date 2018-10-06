@@ -1,0 +1,1 @@
+gaia faucet: https://gaia.faucetcosmos.network/
