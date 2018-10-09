@@ -8,6 +8,8 @@ white paper: https://cosmos.network/docs/resources/whitepaper.html#introduction
 A step-by-step guide to join Cosmos Hub testnet
 https://medium.com/forbole/a-step-by-step-guide-to-join-cosmos-hub-testnet-e591a3d2cb41
 
+理解Tendermint：如何在公有链领域运用基于BFT的PoS共识
+https://mp.weixin.qq.com/s/hm087n59kkXiX2yR0FoqHA
 
 A Beginner’s Guide to Ethermint
 https://blog.cosmos.network/a-beginners-guide-to-ethermint-38ee15f8a6f4
