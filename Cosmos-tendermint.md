@@ -19,9 +19,8 @@ https://forum.cosmos.network/t/validator-candidates/127
 
 
 
+https://mp.weixin.qq.com/s/VhxpkBlBWefFI3yjodEVAA
 01
-
-
 
 Cosmos未来会有哪些竞争者?
 
