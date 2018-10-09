@@ -9,3 +9,7 @@ white paper: https://cosmos.network/docs/resources/whitepaper.html#introduction
 
 A Beginner’s Guide to Ethermint
 https://blog.cosmos.network/a-beginners-guide-to-ethermint-38ee15f8a6f4
+
+
+Developer guide (Very good source):
+https://blog.cosmos.network/a-tour-of-cosmos-for-developers-7517ba1b4045 
